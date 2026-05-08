@@ -1,0 +1,140 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #111;
+  padding: 1rem;
+  z-index: 100;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+  justify-content: center;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+}
+
+.hero {
+  height: 100vh;
+  background: #eee;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-top: 4rem;
+}
+
+.arrow {
+  margin-top: 2rem;
+  font-size: 2rem;
+}
+
+.section {
+  padding: 5rem 2rem;
+  min-height: 100vh;
+}
+
+.section h2 {
+  margin-bottom: 2rem;
+}
+
+.box,
+.timeline-box {
+  width: 100px;
+  height: 100px;
+  background: #3498db;
+}
+
+.items {
+  display: flex;
+  gap: 1rem;
+}
+
+.item {
+  padding: 1rem;
+  background: #ddd;
+  flex: 1;
+  text-align: center;
+}
+
+.dropdown {
+  overflow: hidden;
+  height: 0;
+  opacity: 0;
+  background: #f1f1f1;
+  padding: 0 1rem;
+}
+
+.scroll-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.horizontal {
+  height: 100vh;
+  overflow: hidden;
+}
+
+.horizontal-track {
+  display: flex;
+  height: 100%;
+}
+
+.panel {
+  min-width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ccc;
+  font-size: 2rem;
+}
+
+.accordion-header {
+  width: 100%;
+  text-align: left;
+  padding: 1rem;
+  border: none;
+  background: #ddd;
+  cursor: pointer;
+}
+
+.accordion-content {
+  overflow: hidden;
+  height: 0;
+  padding: 0 1rem;
+}
+
+
+.modal {
+  padding: 2rem;
+  border: none;
+}
+
+
+.footer {
+  height: 50vh;
+  background: #111;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
